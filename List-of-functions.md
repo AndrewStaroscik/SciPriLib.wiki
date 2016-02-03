@@ -1,3 +1,6 @@
+##[d3 elements](#d3Elem) 
+<b>[swtch](#swtch)</b> - a set of methods to render and modify a switch as svg controlled by d3. 
+
 ##[Formatting](#formatting)
 <b>[niceExp](#niceExp)</b> -  sp.niceExp(n, len) - takes a number and returns an object containing a string to render an exponential number in html along with other information about the number rounded to len (the second argument).
 
@@ -9,6 +12,15 @@
 ***
 
 ***
+### <a name="d3Elem">Adding SVG elements with d3</a>
+<a name="swtch">`sP.swtch`</a> - Points to an object that contains methods for creating, rendering and updating an svg switch
+
+* `sP.swtch.newSwtch(o,p)` - need to document
+
+* `sP.swtch.renderSwtch(svg, o)` - need to document
+
+* `sP.swtch.toggleSwitch(svg, o, p)` - - need to document
+
 
 ### <a name="formatting">Formatting</a>
 
