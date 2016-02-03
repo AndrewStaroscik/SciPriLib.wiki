@@ -13,7 +13,7 @@
 
 ***
 ### <a name="d3Elem">Adding SVG elements with d3</a>
-<a name="swtch">`sP.swtch`</a> - Points to an object that contains methods for creating, rendering and updating an svg switch
+<a name="swtch">`sP.swtch`</a> - Points to an object that contains methods for creating, rendering and updating an svg switch this [gist](http://bl.ocks.org/AndrewStaroscik/6cd072b09a909f8ac7c5) shows the switch calls on an item that does not use [pym](http://blog.apps.npr.org/pym.js/dist/pym.js) for scaling
 
 * `sP.swtch.newSwtch(o,p)` - need to document
 
