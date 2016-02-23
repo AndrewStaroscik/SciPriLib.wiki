@@ -93,6 +93,6 @@ Takes 4 parameters:
 sP.pF.setFrame("testdiv", [200,100], 75, 200, 10);
 ```
 
-Will find the div with id testdiv and scale it to 75px by 37.5px. Will not let the div get any bigger than 200x100 or any smaller than 10x5
+Will find the div with id testdiv and scale it to 75px by 37.5px. Will not let the div get any bigger than 200x100 or any smaller than 10x5. See a messy example of the sP.pf functions at [this bl.ock](http://bl.ocks.org/AndrewStaroscik/fd920812330db427f0b1)
 
 ***
