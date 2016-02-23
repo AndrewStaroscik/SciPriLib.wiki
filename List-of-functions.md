@@ -9,7 +9,9 @@
 
 ##[Element Scaling](#elscale) - Methods used with the [pymjs](http://blog.apps.npr.org/pym.js/) iFrame embed system.
 <b>[pf](#pfobj)</b> - A set of methods for resizing elements.
+
 <b>[pf.scEl](#pfscel)</b> - sp.pf.scEl(v,n,o, aR) - Generic function for resizing an attribute based on the relative change of another attribute.
+
 <b>[pf.setFrame](#pfsetframe)</b> - sp.pf.setFrame(id, dim, cW, max, min) - Specifically for resetting the height and widths of a div based on size and aspect ratio of a container.
 
 ***
