@@ -20,7 +20,8 @@
 
 ***
 ### <a name="d3Elem">Adding SVG elements with d3</a>
-<a name="swtch">`sP.swtch`</a> - Points to an object that contains methods for creating, rendering and updating an svg switch this [gist](http://bl.ocks.org/AndrewStaroscik/6cd072b09a909f8ac7c5) shows the switch calls on an item that does not use [pym](http://blog.apps.npr.org/pym.js/dist/pym.js) for scaling
+#####<a name="swtch">`sP.swtch`</a>
+Points to an object that contains methods for creating, rendering and updating an svg switch this [gist](http://bl.ocks.org/AndrewStaroscik/6cd072b09a909f8ac7c5) shows the switch calls on an item that does not use [pym](http://blog.apps.npr.org/pym.js/dist/pym.js) for scaling
 
 * `sP.swtch.newSwtch(o,p)` - need to document
 
@@ -31,7 +32,8 @@
 
 ### <a name="formatting">Formatting</a>
 
-<a name="niceExp">`sP.niceExp(n,[len])`</a> - Function to deal with the desire to format exponents as nx10^n in html rather than with e notation.  Takes the number and an optional number of decimal places to put on the number. It returns an object with information about the conversion process to make the back calculating easier if the number needs to displayed as html and also used again as a number
+#####<a name="niceExp">`sP.niceExp(n,[len])`</a>
+Function to deal with the desire to format exponents as nx10^n in html rather than with e notation.  Takes the number and an optional number of decimal places to put on the number. It returns an object with information about the conversion process to make the back calculating easier if the number needs to displayed as html and also used again as a number
 
 ```js
 sP.niceExp(0.00005678,3);
@@ -52,7 +54,8 @@ sP.niceExp(0.00005678,3);
 
 ### <a name="numop">Numerical Operations</a>
 
-<a name="rndToX">`sP.rndToX(n,x)`</a> - takes two values (n and x) and returns n rounded to the sepcified number of decimal points (x). Similar to the internal function toFixed but returns a number not a string.
+#####<a name="rndToX">`sP.rndToX(n,x)`</a> 
+takes two values (n and x) and returns n rounded to the sepcified number of decimal points (x). Similar to the internal function toFixed but returns a number not a string.
 
 ```js
 sP.rndToX(234.56789,3); // returns 234.57
@@ -62,7 +65,8 @@ sP.rndToX(234.56789,3); // returns 234.57
 ### <a name="elscale">Element Scaling</a>
 <a name="pfobj">`sP..pf...`</a> - object containing other methods 
 
-<a name="pfscel">`sp.pf.scEl(v,n,o, aR)`</a> - Generic function for resizing an attribute based on the relative change of another attribute. Designed to work with pymjs so the other attribute is the original width of the surrounding div and the current width of that same div
+#####<a name="pfscel">`sp.pf.scEl(v,n,o, aR)`</a>
+Generic function for resizing an attribute based on the relative change of another attribute. Designed to work with pymjs so the other attribute is the original width of the surrounding div and the current width of that same div
 
 Takes 4 parameters: 
 * v: the value to adjust. This should be the value at full or original size. 
@@ -76,7 +80,7 @@ sP.pf.scEl(10, 100, 200, 1); // returns 5
 
 10 is the size of the attribute when the illustration loads at full size. calculation is: (10 * 100 / 200) * 1
 
-####<a name="pfsetframe">`sp.pf.setFrame(id, dim, cW, max, min)`</a> -
+#####<a name="pfsetframe">`sp.pf.setFrame(id, dim, cW, max, min)`</a>
 Specifically for resetting the height and widths of a div based on size and aspect ratio of a container. Designed to work with pymjs. Takes information about the div and the scaling of the container and resets it. There is no return. The function does the resizing. 
 
 Takes 4 parameters: 
