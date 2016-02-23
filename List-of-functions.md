@@ -7,6 +7,11 @@
 ##[Numerical Operations](#numop)
 <b>[rndToX](#rndToX)</b> -  sp.rndToX(n, x) - takes a number and rounds it to x decimal places
 
+##[Element Scaling](#elscale) - Methods used with the [pymjs](http://blog.apps.npr.org/pym.js/) iFrame embed system.
+<b>[pf](#pfobj)</b> - A set of methods for resizing elements.
+<b>[pf.scEl](#pfscel)</b> - sp.pf.scEl(v,n,o, aR) - Generic function for resizing an attribute based on the relative change of another attribute.
+<b>[pf.setFrame](#pfsetframe)</b> - sp.pf.setFrame(id, dim, cW, max, min) - Specifically for resetting the height and widths of a div based on size and aspect ratio of a container.
+
 ***
 
 ***
@@ -50,5 +55,37 @@ sP.niceExp(0.00005678,3);
 ```js
 sP.rndToX(234.56789,3); // returns 234.57
 ```
+
+
+### <a name="elscale">Element Scaling</a>
+<a name="pfobj">`sP..pf...`</a> - object containing other methods 
+
+<a name="pfscel">`sp.pf.scEl(v,n,o, aR)`</a> - Generic function for resizing an attribute based on the relative change of another attribute. Designed to work with pymjs so the other attribute is the original width of the surrounding div and the current width of that same div
+
+Takes 4 parameters: 
+* v: the value to adjust. This should be the value at full or original size. 
+* n: new width of the reference attribute. With pymjs it is usually the width of the resized containing div. 
+* o: original width of the reference attribute. With pymjs this is usually the original width of the resizable containing div.
+* aR: aspect ratio if height change is needed. will default to 1 if nothing entered.
+
+```js
+sP.pf.scEl(10, 100, 200, 1); // returns 5
+```
+
+10 is the size of the attribute when the illustration loads at full size. calculation is: (10 * 100 / 200) * 1
+
+<a name="pfsetframe">`sp.pf.setFrame(id, dim, cW, max, min)`</a> - - Specifically for resetting the height and widths of a div based on size and aspect ratio of a container. Designed to work with pymjs. Takes information about the div and the scaling of the container and resets it. There is no return. The function does the resizing. 
+
+Takes 4 parameters: 
+* id: the id of the div. ***Required*** method only works on one div at a time identified by its unique id. 
+* dim:the width and height of element at full size in the form of [w,h] ***Needs to be an array***
+* cW: the current width of the container pymjs is using to rescale everything. Will be used to scale to element appropriately.  
+* max: maximum width of the containing div - div won't get any bigger than this should match dim[0]
+* min: minimum width of the containing div - div won't get any smaller than this. 
+```js
+sP.pF.setFrame("testdiv", [200,100], 75, 200, 10);
+```
+
+Will find the div with id testdiv and scale it to 75px by 37.5px. Will not let the div get any bigger than 200x100 or any smaller than 10x5
 
 ***
