@@ -76,7 +76,8 @@ sP.pf.scEl(10, 100, 200, 1); // returns 5
 
 10 is the size of the attribute when the illustration loads at full size. calculation is: (10 * 100 / 200) * 1
 
-<a name="pfsetframe">`sp.pf.setFrame(id, dim, cW, max, min)`</a> - - Specifically for resetting the height and widths of a div based on size and aspect ratio of a container. Designed to work with pymjs. Takes information about the div and the scaling of the container and resets it. There is no return. The function does the resizing. 
+####<a name="pfsetframe">`sp.pf.setFrame(id, dim, cW, max, min)`</a> -
+Specifically for resetting the height and widths of a div based on size and aspect ratio of a container. Designed to work with pymjs. Takes information about the div and the scaling of the container and resets it. There is no return. The function does the resizing. 
 
 Takes 4 parameters: 
 * id: the id of the div. ***Required*** method only works on one div at a time identified by its unique id. 
