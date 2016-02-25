@@ -65,7 +65,7 @@ sP.rndToX(234.56789,3); // returns 234.57
 ### <a name="elscale">Element Scaling</a>
 <a name="pfobj">`sP..pf...`</a> - object containing other methods 
 
-#####<a name="pfscel">`sp.pf.scEl(v,n,o, aR)`</a>
+#####<a name="pfscel">`sp.pF.scEl(v,n,o, aR)`</a>
 Generic function for resizing an attribute based on the relative change of another attribute. Designed to work with pymjs so the other attribute is the original width of the surrounding div and the current width of that same div
 
 Takes 4 parameters: 
@@ -75,12 +75,12 @@ Takes 4 parameters:
 * aR: aspect ratio if height change is needed. will default to 1 if nothing entered.
 
 ```js
-sP.pf.scEl(10, 100, 200, 1); // returns 5
+sP.pF.scEl(10, 100, 200, 1); // returns 5
 ```
 
 10 is the size of the attribute when the illustration loads at full size. calculation is: (10 * 100 / 200) * 1
 
-#####<a name="pfsetframe">`sp.pf.setFrame(id, dim, cW, max, min)`</a>
+#####<a name="pfsetframe">`sp.pF.setFrame(id, dim, cW, max, min)`</a>
 Specifically for resetting the height and widths of a div based on size and aspect ratio of a container. Designed to work with pymjs. Takes information about the div and the scaling of the container and resets it. There is no return. The function does the resizing. 
 
 Takes 4 parameters: 
