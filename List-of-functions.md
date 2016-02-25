@@ -8,11 +8,11 @@
 <b>[rndToX](#rndToX)</b> -  sP.rndToX(n, x) - takes a number and rounds it to x decimal places
 
 ##[Element Scaling](#elscale) - Methods used with the [pymjs](http://blog.apps.npr.org/pym.js/) iFrame embed system.
-<b>[pf](#pfobj)</b> - A set of methods for resizing elements.
+<b>[pF](#pfobj)</b> - A set of methods for resizing elements.
 
-<b>[pf.scEl](#pfscel)</b> - sP.pf.scEl(v,n,o, aR) - Generic function for resizing an attribute based on the relative change of another attribute.
+<b>[pF.scEl](#pfscel)</b> - sP.pf.scEl(v,n,o, aR) - Generic function for resizing an attribute based on the relative change of another attribute.
 
-<b>[pf.setFrame](#pfsetframe)</b> - sP.pf.setFrame(id, dim, cW, max, min) - Specifically for resetting the height and widths of a div based on size and aspect ratio of a container.
+<b>[pF.setFrame](#pfsetframe)</b> - sP.pf.setFrame(id, dim, cW, max, min) - Specifically for resetting the height and widths of a div based on size and aspect ratio of a container.
 
 ***
 
@@ -63,7 +63,7 @@ sP.rndToX(234.56789,3); // returns 234.57
 
 
 ### <a name="elscale">Element Scaling</a>
-<a name="pfobj">`sP..pf...`</a> - object containing other methods 
+<a name="pfobj">`sP.pF...`</a> - object containing other methods 
 
 #####<a name="pfscel">`sp.pF.scEl(v,n,o, aR)`</a>
 Generic function for resizing an attribute based on the relative change of another attribute. Designed to work with pymjs so the other attribute is the original width of the surrounding div and the current width of that same div
